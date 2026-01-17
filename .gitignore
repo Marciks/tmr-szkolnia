@@ -1,0 +1,77 @@
+# TMR Szkolenia - .gitignore
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies (if using npm/yarn)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build files
+dist/
+build/
+*.min.js
+*.min.css
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Large media files (add to Git LFS if needed)
+*.mp4
+*.mov
+*.avi
+*.mkv
+videos/
+
+# Private documents
+private/
+drafts/
+notes.txt
+
+# FTP upload configs
+.ftpconfig
+sftp-config.json
+
+# Certificate files
+*.pem
+*.key
+*.crt
+
+# Analytics
+.vercel
+.netlify
